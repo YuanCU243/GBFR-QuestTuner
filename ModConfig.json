@@ -1,0 +1,27 @@
+{
+  "ModId": "gbfr.dbg.questwatch",
+  "ModName": "GBFR Debug Quest Watcher",
+  "ModAuthor": "debug",
+  "ModVersion": "1.0.0",
+  "ModDescription": "Read-only watcher of QuestManager.QuestId (no hooks).",
+  "ModDll": "gbfr.dbg.questwatch.dll",
+  "ModIcon": "",
+  "ModR2RManagedDll32": "",
+  "ModR2RManagedDll64": "",
+  "ModNativeDll32": "",
+  "ModNativeDll64": "",
+  "Tags": [],
+  "CanUnload": false,
+  "HasExports": false,
+  "IsLibrary": false,
+  "ReleaseMetadataFileName": "",
+  "PluginData": {},
+  "IsUniversalMod": false,
+  "ModDependencies": [],
+  "OptionalDependencies": [],
+  "SupportedAppId": [
+    "granblue_fantasy_relink.exe",
+    "granblue_fantasy_relink.exe_dup"
+  ],
+  "ProjectUrl": ""
+}
